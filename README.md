@@ -1,3 +1,11 @@
+![Ovia Inc — Memorilla architecture: a document collection compressed into a small set of memory tokens for a frozen LLM](assets/architecture.png)
+
+> **Ovia Inc fork** — We maintain this fork of [snap-stanford/memorilla](https://github.com/snap-stanford/memorilla), Memorilla: a latent semantic memory system from Stanford's SNAP group. Memorilla reads an entire document collection — a user's past conversations, a long book — and compresses what a question needs into a small set of query-dependent memory tokens (16 in the reported setup) for a frozen LLM. The published results report the best average performance against methods such as Mem0 and MemoRAG, higher accuracy than full-context reading on FactKG (84.33% vs. 80.43%) at 108× fewer tokens, and an agent that keeps learning from its own history (TextWorld success 18.6% → 24.2%). Paper: [arXiv 2610.21375](https://arxiv.org/abs/2610.21375). Project site: https://memory.stanford.edu/
+>
+> **Story:** memory decides what an agent can carry between sessions, and context engineering decides what memory is worth carrying. A system that distils a whole archive into a handful of tokens the model can actually use speaks directly to both — the same compression problem our token and context work keeps meeting, answered here with research-grade evidence instead of heuristics. The fork sits on the memory shelf for evaluation: how latent memory compares with the retrieval and summarisation routes, and what a fixed memory budget does to long-running agent work. Upstream credit: Stanford SNAP (snap-stanford). License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+
+---
+
 <h1 align="center">
   <img src="assets/gorilla.png" alt="" height="60" align="absmiddle" />
   &nbsp;Memorilla: Latent Semantic Memory for LLMs
